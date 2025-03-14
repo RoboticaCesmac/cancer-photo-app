@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "cancer",
+    "name": "Snap Oral Cancer",
     "slug": "cancer",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -28,7 +28,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "br.com.carloswgama.cancerbucal",
+      "package": "br.com.carloswgama.snaporalcancer1",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ec3237"

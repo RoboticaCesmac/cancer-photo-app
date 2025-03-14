@@ -17,7 +17,7 @@ export function AboutScreen (props: AboutScreenProps) {
 
                 <Text style={styles.welcome}>Bem vindo</Text>
 
-                <Text style={styles.description}> O AppCancerBucal é um aplicativo desenvolvido no Centro Universitário CESMAC como parceria entre o Mestrado Profissional Pesquisa em Saúde com o Centro de Inovação Tecnológica.</Text>
+                <Text style={styles.description}> O Snap Oral Cancer é um aplicativo desenvolvido no Centro Universitário CESMAC como parceria entre o Mestrado Profissional Pesquisa em Saúde com o Centro de Inovação Tecnológica.</Text>
                 <Image source={require('./../../assets/logos/cesmac.png')} style={{alignSelf:'center'}}/>
                 <View style={{justifyContent:'space-around', flexDirection: 'row', marginTop:10}}>
                     <Image source={require('./../../assets/logos/mpps.png')} />
