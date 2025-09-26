@@ -1,7 +1,7 @@
 import React from 'react';
 import { MainNavigation } from './src/navigation';
 import { useFonts, Spartan_400Regular, Spartan_700Bold } from '@expo-google-fonts/spartan';
-import { LoadingScreen } from './src/loading';
+import { LoadingScreen } from './src/app';
 import { StatusBar, Text, View } from 'react-native';
 import * as Updates from 'expo-updates';
 import { useState } from 'react';
