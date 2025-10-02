@@ -1,0 +1,29 @@
+# - Paciente
+
+--- Profissional do posto
+--- Especialista
+
+-----------------------------
+
+- Integração com ChatGHPT
+- Adição de uma Tele Consulta
+--- Cadastro de Pacientes
+--- Cadastro do Especialista
+--- Troca de Mensagems/Video Conferência 
+
+-----------------------------
+--- Especialista
+------- Cadastro
+------- Visualizar as fotos de quem enviou, caso liberou
+
+
+-----------------------------
+Modulos:
+1 - Opção de Cadastro de Espcialista e Profissional
+2 - Cadastro de Pacientes (Prontuario)
+3 - LLM da Vida
+4 - AGendamento de Consultas
+
+================================================================================
+Acessibilidades de Surdos:
+

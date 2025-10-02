@@ -1,6 +1,5 @@
 import * as React from 'react';
-import { View, Text, StyleSheet, Image } from 'react-native';
-import { ScrollView } from 'react-native-gesture-handler';
+import { View, Text, StyleSheet, Image, ScrollView } from 'react-native';
 import AppFooter from '../../components/footer';
 import AppHeader from '../../components/header';
 import { AppColors } from '../../theme/colors';

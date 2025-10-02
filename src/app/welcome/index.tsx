@@ -1,21 +1,27 @@
-import * as React from 'react';
-import { View, Text, StyleSheet, Image, Pressable } from 'react-native';
+import { useRef, useState } from 'react';
+import { View, Text, StyleSheet, Image, Pressable, Button } from 'react-native';
 import { AppColors, AppFonts } from '../../theme';
 import Svg, { Path } from 'react-native-svg';
+import { Modalize } from 'react-native-modalize';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
+import { LoginModal, RegisterModal } from './modals/login';
+import { AppButton } from '../../theme/components';
 
 export default function LoadingScreen () {
 
+    const modal = useRef<Modalize>(null);
+    const [ typeModal, setTypeModal ] = useState<'login' | 'register'>('login');
+    // ------
+    const openModal = async(type:'login' | 'register') => {
+        setTypeModal(type);
+        modal.current?.open();
+    }
+    // ------
+    
 
-
-    // ---------------------
-    const AppButton = ({title, onPress, backgroundColor = 'white'}: {title: string, onPress: () => void, backgroundColor?: string}) => (
-        <Pressable style={{flex:1}} onPress={onPress} style={({pressed}) => [styles.btnContainer, {backgroundColor}, {opacity: pressed ? 0.5 : 1}]}>
-                <Text style={{fontFamily: AppFonts.regular, color: 'white', fontSize: 10}}> {title}</Text>
-        </Pressable>
-    )
-    // ---------------------
+    // ----------------------------------------
     return (
-    <View style={styles.container}>
+    <GestureHandlerRootView  style={styles.container}>
         {/* HEADER */}
         <View style={{paddingTop: 30, height: 250, width: '100%', backgroundColor: AppColors.primary, alignItems:'center'}}>
             <Image source={require('../../assets/logos/logo-white.png')} style={{width:100, height:135}} />
@@ -41,11 +47,26 @@ export default function LoadingScreen () {
         Logue no sistema para ter acesso completo`}</Text>
 
         {/* FOOTER */}
-        <View style={{flexDirection:'row', marginBottom: 70}}>
-            <AppButton title="LOGAR" onPress={() => console.log('logar')} backgroundColor={AppColors.primary} />
-            <AppButton title="CADASTRAR" onPress={() => console.log('cadastrar')} backgroundColor={AppColors.primary}/>
+       
+        {/* BOTÕES */}
+        <View style={{flexDirection:'row', marginBottom: 90, justifyContent:'space-around'}}>
+            <AppButton title="LOGAR" onPress={() => openModal('login')}  />
+            <AppButton title="CADASTRAR" onPress={() => openModal('register')}  />
         </View>
-    </View>
+        {/* MODAL */}
+
+        <Modalize
+            ref={modal}
+            modalTopOffset={230}
+        >
+            <Button onPress={() => modal.current?.close()} title="Fechar" color={AppColors.primary} />
+
+            { typeModal === 'login' && <LoginModal/>}
+            { typeModal === 'register' && <RegisterModal/>}
+        </Modalize>
+       
+
+    </GestureHandlerRootView>
     );
 }
 
@@ -83,5 +104,4 @@ const styles = StyleSheet.create({
         marginHorizontal: 10,
         borderRadius: 10
     }
-
 });

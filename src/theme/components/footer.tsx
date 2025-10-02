@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import { AppColors } from '../theme/colors';
+import { AppColors } from '../colors';
 
 export interface AppFooterProps {
 }

@@ -1,8 +1,8 @@
 import * as React from 'react';
 import { memo } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
-import { AppColors } from '../theme/colors';
-import { AppFonts } from '../theme/fonts';
+import { AppColors } from '../colors';
+import { AppFonts } from '../fonts';
 
 export interface AppHeaderProps {
     title: string;
